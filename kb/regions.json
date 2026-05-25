@@ -1,0 +1,403 @@
+[
+  {
+    "id": "V1",
+    "name": "Primary Visual Cortex",
+    "atlas_label": "V1",
+    "hcp_mmp1_label": "V1",
+    "yeo_network": "Visual",
+    "function_summary": "Low-level visual feature processing: orientation, spatial frequency, contrast, color opponency. Retinotopically organized.",
+    "cognitive_effects": ["edge_detection", "luminance_contrast", "spatial_frequency", "flicker_detection"],
+    "affective_valence": "neutral",
+    "stimulus_sensitivity": {
+      "luminance_contrast": 0.92,
+      "spatial_frequency_high": 0.85,
+      "motion_coherent": 0.71,
+      "color_saturation": 0.78,
+      "face_vs_object": 0.12
+    },
+    "references": [
+      "Wandell BA & Winawer J (2011). Imaging retinotopic maps in the human brain. Vision Res 51(7):718-737.",
+      "Sereno MI et al. (1995). Borders of multiple visual areas in humans revealed by functional MRI. Science 268:889-893."
+    ]
+  },
+  {
+    "id": "V2",
+    "name": "Secondary Visual Cortex",
+    "atlas_label": "V2",
+    "hcp_mmp1_label": "V2",
+    "yeo_network": "Visual",
+    "function_summary": "Processes contours, illusory contours, figure-ground segregation. Adjacent to V1 with similar but more complex tuning.",
+    "cognitive_effects": ["contour_integration", "figure_ground", "depth_cues"],
+    "affective_valence": "neutral",
+    "stimulus_sensitivity": {
+      "luminance_contrast": 0.88,
+      "spatial_frequency_high": 0.80,
+      "motion_coherent": 0.68,
+      "color_saturation": 0.75,
+      "face_vs_object": 0.18
+    },
+    "references": [
+      "Tootell RBH et al. (1997). Functional analysis of V3A and related areas in human visual cortex. J Neurosci 17(18):7060-7078."
+    ]
+  },
+  {
+    "id": "V4",
+    "name": "Visual Area V4 (Color Processing)",
+    "atlas_label": "V4",
+    "hcp_mmp1_label": "V4",
+    "yeo_network": "Visual",
+    "function_summary": "Color processing, form recognition, mid-level object features. Strong color selectivity; key for aesthetic color response.",
+    "cognitive_effects": ["color_perception", "color_constancy", "shape_recognition", "aesthetic_color_response"],
+    "affective_valence": "positive_bias",
+    "stimulus_sensitivity": {
+      "color_saturation": 0.95,
+      "color_hue_shift": 0.89,
+      "luminance_contrast": 0.60,
+      "spatial_frequency_mid": 0.72,
+      "face_vs_object": 0.35
+    },
+    "references": [
+      "Hadjikhani N et al. (1998). Retinotopy and color sensitivity in human visual cortical area V8. Nat Neurosci 1(3):235-241.",
+      "Zeki S et al. (1991). A direct demonstration of functional specialization in human visual cortex. J Neurosci 11(3):641-649."
+    ]
+  },
+  {
+    "id": "MT",
+    "name": "Middle Temporal Area (Motion)",
+    "atlas_label": "MT+",
+    "hcp_mmp1_label": "MT",
+    "yeo_network": "DorsalAttention",
+    "function_summary": "Motion processing, speed and direction selectivity. Critical for perceiving smooth motion, optic flow, animation.",
+    "cognitive_effects": ["motion_perception", "speed_estimation", "optic_flow", "animation_smoothness"],
+    "affective_valence": "arousal_modulating",
+    "stimulus_sensitivity": {
+      "motion_speed": 0.97,
+      "motion_coherence": 0.94,
+      "motion_direction": 0.90,
+      "luminance_contrast": 0.55,
+      "color_saturation": 0.22
+    },
+    "references": [
+      "Tootell RBH et al. (1995). Functional analysis of human MT and related visual cortical areas using magnetic resonance imaging. J Neurosci 15(4):3215-3230.",
+      "Zeki S et al. (1993). The cortical projections of foveal striate cortex in the macaque monkey. J Comp Neurol 333:578-591."
+    ]
+  },
+  {
+    "id": "FFA",
+    "name": "Fusiform Face Area",
+    "atlas_label": "FFC",
+    "hcp_mmp1_label": "FFC",
+    "yeo_network": "VentralAttention",
+    "function_summary": "Face-selective processing: identity, expression, gaze direction. Responds to faces > objects by large margin.",
+    "cognitive_effects": ["face_recognition", "expression_reading", "social_trust", "empathy_engagement"],
+    "affective_valence": "social_positive",
+    "stimulus_sensitivity": {
+      "face_presence": 0.96,
+      "face_expression": 0.88,
+      "gaze_direction": 0.82,
+      "social_scene": 0.75,
+      "color_saturation": 0.30
+    },
+    "references": [
+      "Kanwisher N et al. (1997). The fusiform face area: a module in human extrastriate cortex specialized for face perception. J Neurosci 17(11):4302-4311.",
+      "Grill-Spector K et al. (2004). The fusiform face area subserves face perception, not generic within-category identification. Nat Neurosci 7:555-562."
+    ]
+  },
+  {
+    "id": "PPA",
+    "name": "Parahippocampal Place Area",
+    "atlas_label": "PHA",
+    "hcp_mmp1_label": "PHA1",
+    "yeo_network": "DefaultMode",
+    "function_summary": "Scene and place processing. Responds strongly to spatial layout, rooms, landscapes, architectural scenes.",
+    "cognitive_effects": ["spatial_navigation", "scene_recognition", "context_setting", "environmental_familiarity"],
+    "affective_valence": "calm_grounding",
+    "stimulus_sensitivity": {
+      "scene_presence": 0.94,
+      "spatial_layout": 0.91,
+      "architectural_depth": 0.85,
+      "open_vs_closed_space": 0.80,
+      "face_presence": 0.08
+    },
+    "references": [
+      "Epstein RA & Kanwisher N (1998). A cortical representation of the local visual environment. Nature 392:598-601.",
+      "Epstein RA (2008). Parahippocampal and retrosplenial contributions to human spatial navigation. Trends Cogn Sci 12(10):388-396."
+    ]
+  },
+  {
+    "id": "LOC",
+    "name": "Lateral Occipital Complex",
+    "atlas_label": "LO",
+    "hcp_mmp1_label": "LO1",
+    "yeo_network": "Visual",
+    "function_summary": "Object recognition, shape processing. Responds to intact objects > scrambled. Key for UI icon comprehension.",
+    "cognitive_effects": ["object_recognition", "shape_completion", "icon_comprehension", "visual_search"],
+    "affective_valence": "neutral",
+    "stimulus_sensitivity": {
+      "object_integrity": 0.90,
+      "shape_regularity": 0.85,
+      "spatial_frequency_mid": 0.70,
+      "texture_vs_shape": 0.78
+    },
+    "references": [
+      "Malach R et al. (1995). Object-related activity revealed by functional magnetic resonance imaging in human occipital cortex. Proc Natl Acad Sci 92:8135-8139.",
+      "Grill-Spector K et al. (1998). A sequence of object-processing stages revealed by fMRI in the human occipital lobe. Hum Brain Mapp 6(4):316-328."
+    ]
+  },
+  {
+    "id": "IPS",
+    "name": "Intraparietal Sulcus",
+    "atlas_label": "IPS1",
+    "hcp_mmp1_label": "AIP",
+    "yeo_network": "DorsalAttention",
+    "function_summary": "Spatial attention, numerosity, working memory for visual locations. Activated by visual salience and target search.",
+    "cognitive_effects": ["spatial_attention", "visual_salience", "target_detection", "working_memory"],
+    "affective_valence": "arousal_positive",
+    "stimulus_sensitivity": {
+      "visual_salience": 0.88,
+      "target_presence": 0.85,
+      "numerosity": 0.82,
+      "spatial_change": 0.79
+    },
+    "references": [
+      "Corbetta M & Shulman GL (2002). Control of goal-directed and stimulus-driven attention in the brain. Nat Rev Neurosci 3(3):201-215.",
+      "Silver MA & Kastner S (2009). Topographic maps in human frontal and parietal cortex. Trends Cogn Sci 13(11):488-495."
+    ]
+  },
+  {
+    "id": "TPJ",
+    "name": "Temporoparietal Junction",
+    "atlas_label": "TPOJ",
+    "hcp_mmp1_label": "TPOJ1",
+    "yeo_network": "VentralAttention",
+    "function_summary": "Theory of mind, reorienting attention, social cognition, unexpected events. Activated by social relevance.",
+    "cognitive_effects": ["social_cognition", "theory_of_mind", "surprise", "attention_reorienting"],
+    "affective_valence": "social_positive",
+    "stimulus_sensitivity": {
+      "social_scene": 0.88,
+      "unexpected_event": 0.85,
+      "agent_vs_object": 0.82,
+      "face_expression": 0.70
+    },
+    "references": [
+      "Saxe R & Kanwisher N (2003). People thinking about thinking people. NeuroImage 19(4):1835-1842.",
+      "Corbetta M et al. (2008). The reorienting system of the human brain: from environment to theory of mind. Neuron 58(3):306-324."
+    ]
+  },
+  {
+    "id": "ACC",
+    "name": "Anterior Cingulate Cortex",
+    "atlas_label": "ACC",
+    "hcp_mmp1_label": "a24",
+    "yeo_network": "CinguloOpercular",
+    "function_summary": "Conflict monitoring, error detection, emotional regulation, pain, effort cost. Activated by friction and cognitive load.",
+    "cognitive_effects": ["conflict_detection", "error_monitoring", "cognitive_load", "effort_perception"],
+    "affective_valence": "arousal_negative",
+    "stimulus_sensitivity": {
+      "response_conflict": 0.91,
+      "error_feedback": 0.88,
+      "pain_cues": 0.85,
+      "cognitive_difficulty": 0.80
+    },
+    "references": [
+      "Botvinick MM et al. (2004). Conflict monitoring and anterior cingulate cortex: an update. Trends Cogn Sci 8(12):539-546.",
+      "Bush G et al. (2000). Cognitive and emotional influences in anterior cingulate cortex. Trends Cogn Sci 4(6):215-222."
+    ]
+  },
+  {
+    "id": "VLPFC",
+    "name": "Ventrolateral Prefrontal Cortex",
+    "atlas_label": "vlPFC",
+    "hcp_mmp1_label": "45",
+    "yeo_network": "Frontoparietal",
+    "function_summary": "Inhibition, semantic retrieval, working memory, language comprehension. Responds to readable/readable UI text.",
+    "cognitive_effects": ["reading_comprehension", "inhibition", "semantic_processing", "decision_making"],
+    "affective_valence": "neutral",
+    "stimulus_sensitivity": {
+      "text_readability": 0.85,
+      "semantic_content": 0.82,
+      "decision_complexity": 0.78,
+      "language_ambiguity": 0.75
+    },
+    "references": [
+      "Badre D & Wagner AD (2007). Left ventrolateral prefrontal cortex and the cognitive control of memory. Neuropsychologia 45(13):2883-2901."
+    ]
+  },
+  {
+    "id": "DLPFC",
+    "name": "Dorsolateral Prefrontal Cortex",
+    "atlas_label": "dlPFC",
+    "hcp_mmp1_label": "46",
+    "yeo_network": "Frontoparietal",
+    "function_summary": "Working memory, planning, cognitive control. Activated by complex multi-step task interfaces.",
+    "cognitive_effects": ["working_memory", "planning", "cognitive_control", "task_switching"],
+    "affective_valence": "neutral",
+    "stimulus_sensitivity": {
+      "task_complexity": 0.90,
+      "n_back_load": 0.88,
+      "planning_depth": 0.85,
+      "rule_conflict": 0.80
+    },
+    "references": [
+      "Curtis CE & D'Esposito M (2003). Persistent activity in the prefrontal cortex during working memory. Trends Cogn Sci 7(9):415-423."
+    ]
+  },
+  {
+    "id": "AMYGDALA",
+    "name": "Amygdala",
+    "atlas_label": "Amygdala",
+    "hcp_mmp1_label": "AMYGDALA",
+    "yeo_network": "Limbic",
+    "function_summary": "Threat detection, fear conditioning, emotional salience, arousal. Activated by high-arousal stimuli and social threats.",
+    "cognitive_effects": ["threat_detection", "fear_response", "emotional_arousal", "urgency_perception"],
+    "affective_valence": "negative_arousal",
+    "stimulus_sensitivity": {
+      "fearful_face": 0.95,
+      "threatening_scene": 0.90,
+      "arousal_high": 0.88,
+      "social_exclusion": 0.82,
+      "countdown_timer": 0.75
+    },
+    "references": [
+      "LeDoux JE (2000). Emotion circuits in the brain. Annu Rev Neurosci 23:155-184.",
+      "Adolphs R et al. (2005). The human amygdala in social judgment. Nature 393:470-474."
+    ]
+  },
+  {
+    "id": "NAC",
+    "name": "Nucleus Accumbens",
+    "atlas_label": "NAc",
+    "hcp_mmp1_label": "NAc",
+    "yeo_network": "Limbic",
+    "function_summary": "Reward prediction, dopamine response, anticipatory pleasure. Activated by unexpected rewards and near-miss events.",
+    "cognitive_effects": ["reward_anticipation", "pleasure_response", "habit_formation", "near_miss_response"],
+    "affective_valence": "positive_arousal",
+    "stimulus_sensitivity": {
+      "reward_cue": 0.95,
+      "near_miss": 0.90,
+      "variable_reward": 0.88,
+      "social_reward": 0.80
+    },
+    "references": [
+      "Knutson B et al. (2001). Anticipation of increasing monetary reward selectively recruits nucleus accumbens. J Neurosci 21(16):RC159.",
+      "Haber SN & Knutson B (2010). The reward circuit: linking primate anatomy and human imaging. Neuropsychopharmacology 35:4-26."
+    ]
+  },
+  {
+    "id": "INSULA",
+    "name": "Anterior Insula",
+    "atlas_label": "aINS",
+    "hcp_mmp1_label": "MI",
+    "yeo_network": "CinguloOpercular",
+    "function_summary": "Interoception, disgust, pain empathy, error prediction, body-state awareness. Activated by uncomfortable UI patterns.",
+    "cognitive_effects": ["disgust_response", "pain_empathy", "interoception", "visceral_discomfort"],
+    "affective_valence": "negative",
+    "stimulus_sensitivity": {
+      "disgust_image": 0.92,
+      "pain_cues": 0.88,
+      "uncertainty_high": 0.75,
+      "dark_pattern_friction": 0.82
+    },
+    "references": [
+      "Craig AD (2009). How do you feel now? The anterior insula and human awareness. Nat Rev Neurosci 10:59-70.",
+      "Wicker B et al. (2003). Both of us disgusted in my insula: the common neural basis of seeing and feeling disgust. Neuron 40(3):655-664."
+    ]
+  },
+  {
+    "id": "A1",
+    "name": "Primary Auditory Cortex",
+    "atlas_label": "A1",
+    "hcp_mmp1_label": "A1",
+    "yeo_network": "DefaultMode",
+    "function_summary": "Low-level auditory processing: frequency, amplitude, spectral content. Tonotopically organized.",
+    "cognitive_effects": ["pitch_perception", "loudness", "sound_localization", "onset_detection"],
+    "affective_valence": "neutral",
+    "stimulus_sensitivity": {
+      "audio_frequency": 0.95,
+      "audio_amplitude": 0.90,
+      "spectral_complexity": 0.82,
+      "audio_onset_sharpness": 0.85
+    },
+    "references": [
+      "Formisano E et al. (2003). Mirror-symmetric tonotopic maps in human primary auditory cortex. Neuron 40(4):859-869."
+    ]
+  },
+  {
+    "id": "BELT",
+    "name": "Auditory Belt / Planum Temporale",
+    "atlas_label": "STSdp",
+    "hcp_mmp1_label": "STSdp",
+    "yeo_network": "DefaultMode",
+    "function_summary": "Complex sound processing, speech, music, voice identity. Responds to harmonic richness and rhythm.",
+    "cognitive_effects": ["speech_perception", "music_processing", "voice_recognition", "rhythm_tracking"],
+    "affective_valence": "positive_bias",
+    "stimulus_sensitivity": {
+      "harmonic_richness": 0.88,
+      "speech_intelligibility": 0.90,
+      "rhythm_regularity": 0.85,
+      "music_vs_noise": 0.87
+    },
+    "references": [
+      "Griffiths TD & Warren JD (2002). The planum temporale as a computational hub. Trends Neurosci 25(7):348-353.",
+      "Zatorre RJ & Salimpoor VN (2013). From perception to pleasure: music and its neural substrates. Proc Natl Acad Sci 110:10430-10437."
+    ]
+  },
+  {
+    "id": "MPFC",
+    "name": "Medial Prefrontal Cortex",
+    "atlas_label": "mPFC",
+    "hcp_mmp1_label": "10r",
+    "yeo_network": "DefaultMode",
+    "function_summary": "Self-referential processing, social value, brand preference, self-relevance judgments.",
+    "cognitive_effects": ["self_relevance", "brand_affinity", "social_value", "autobiographical_memory"],
+    "affective_valence": "positive_self",
+    "stimulus_sensitivity": {
+      "self_relevant_cue": 0.90,
+      "social_acceptance": 0.85,
+      "brand_familiar": 0.78,
+      "personal_narrative": 0.88
+    },
+    "references": [
+      "Kelley WM et al. (2002). Finding the self? An event-related fMRI study. J Cogn Neurosci 14(5):785-794.",
+      "Denny BT et al. (2012). A meta-analysis of functional neuroimaging studies of self- and other judgments reveals a spatial gradient for mentalizing. Soc Cogn Affect Neurosci 7(3):244-255."
+    ]
+  },
+  {
+    "id": "PCC",
+    "name": "Posterior Cingulate Cortex / Precuneus",
+    "atlas_label": "PCC",
+    "hcp_mmp1_label": "31pv",
+    "yeo_network": "DefaultMode",
+    "function_summary": "Default mode, mind wandering, autobiographical memory retrieval, spatial context. Deactivated by focused task engagement.",
+    "cognitive_effects": ["mind_wandering", "autobiographical_memory", "spatial_context", "rest_state"],
+    "affective_valence": "calm_reflective",
+    "stimulus_sensitivity": {
+      "rest_state": 0.90,
+      "autobiographical_cue": 0.85,
+      "narrative_immersion": 0.80,
+      "spatial_memory": 0.78
+    },
+    "references": [
+      "Buckner RL et al. (2008). The brain's default network: anatomy, function, and relevance to disease. Ann N Y Acad Sci 1124:1-38."
+    ]
+  },
+  {
+    "id": "STS",
+    "name": "Superior Temporal Sulcus",
+    "atlas_label": "STS",
+    "hcp_mmp1_label": "STSdp",
+    "yeo_network": "DefaultMode",
+    "function_summary": "Biological motion, speech audiovisual integration, social perception, gaze following.",
+    "cognitive_effects": ["biological_motion", "social_gaze", "audiovisual_speech", "social_agency"],
+    "affective_valence": "social_positive",
+    "stimulus_sensitivity": {
+      "biological_motion": 0.92,
+      "audiovisual_congruence": 0.88,
+      "social_gaze": 0.85,
+      "mouth_movements": 0.80
+    },
+    "references": [
+      "Allison T et al. (2000). Social perception from visual cues: role of the STS region. Trends Cogn Sci 4(7):267-278."
+    ]
+  }
+]

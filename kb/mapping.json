@@ -1,0 +1,133 @@
+{
+  "_meta": {
+    "description": "Maps effect_id to ranked brain regions with normalized weights (0-1). Weights derived from literature sensitivity estimates in regions.json. Higher weight = stronger predicted involvement.",
+    "version": "0.1.0",
+    "source": "Literature-derived priors. Upgrade path: replace with TRIBE v2 catalog after stimulus generation run."
+  },
+  "calm_focus": [
+    {"region_id": "PPA", "weight": 0.88, "role": "primary"},
+    {"region_id": "PCC", "weight": 0.80, "role": "primary"},
+    {"region_id": "DLPFC", "weight": 0.72, "role": "modulator"},
+    {"region_id": "A1", "weight": 0.45, "role": "secondary"},
+    {"region_id": "V4", "weight": 0.40, "role": "secondary"}
+  ],
+  "warm_trust": [
+    {"region_id": "FFA", "weight": 0.92, "role": "primary"},
+    {"region_id": "TPJ", "weight": 0.82, "role": "primary"},
+    {"region_id": "MPFC", "weight": 0.78, "role": "primary"},
+    {"region_id": "STS", "weight": 0.75, "role": "secondary"},
+    {"region_id": "V4", "weight": 0.50, "role": "secondary"}
+  ],
+  "reward_anticipation": [
+    {"region_id": "NAC", "weight": 0.95, "role": "primary"},
+    {"region_id": "MPFC", "weight": 0.80, "role": "primary"},
+    {"region_id": "IPS", "weight": 0.65, "role": "secondary"},
+    {"region_id": "MT", "weight": 0.55, "role": "secondary"},
+    {"region_id": "V4", "weight": 0.50, "role": "secondary"}
+  ],
+  "visual_delight": [
+    {"region_id": "V4", "weight": 0.95, "role": "primary"},
+    {"region_id": "LOC", "weight": 0.85, "role": "primary"},
+    {"region_id": "NAC", "weight": 0.75, "role": "primary"},
+    {"region_id": "MT", "weight": 0.60, "role": "secondary"},
+    {"region_id": "V1", "weight": 0.55, "role": "secondary"}
+  ],
+  "smooth_flow": [
+    {"region_id": "MT", "weight": 0.95, "role": "primary"},
+    {"region_id": "DLPFC", "weight": 0.70, "role": "modulator"},
+    {"region_id": "IPS", "weight": 0.65, "role": "secondary"},
+    {"region_id": "V1", "weight": 0.60, "role": "secondary"},
+    {"region_id": "V2", "weight": 0.58, "role": "secondary"}
+  ],
+  "spatial_orientation": [
+    {"region_id": "PPA", "weight": 0.92, "role": "primary"},
+    {"region_id": "IPS", "weight": 0.80, "role": "primary"},
+    {"region_id": "LOC", "weight": 0.65, "role": "secondary"},
+    {"region_id": "MT", "weight": 0.55, "role": "secondary"}
+  ],
+  "focused_attention": [
+    {"region_id": "IPS", "weight": 0.90, "role": "primary"},
+    {"region_id": "MT", "weight": 0.70, "role": "secondary"},
+    {"region_id": "V1", "weight": 0.65, "role": "secondary"},
+    {"region_id": "DLPFC", "weight": 0.60, "role": "modulator"}
+  ],
+  "social_connection": [
+    {"region_id": "FFA", "weight": 0.92, "role": "primary"},
+    {"region_id": "STS", "weight": 0.88, "role": "primary"},
+    {"region_id": "TPJ", "weight": 0.85, "role": "primary"},
+    {"region_id": "MPFC", "weight": 0.82, "role": "primary"},
+    {"region_id": "BELT", "weight": 0.65, "role": "secondary"}
+  ],
+  "deep_immersion": [
+    {"region_id": "PCC", "weight": 0.88, "role": "primary"},
+    {"region_id": "MPFC", "weight": 0.82, "role": "primary"},
+    {"region_id": "STS", "weight": 0.78, "role": "primary"},
+    {"region_id": "MT", "weight": 0.65, "role": "secondary"},
+    {"region_id": "BELT", "weight": 0.60, "role": "secondary"}
+  ],
+  "energized_action": [
+    {"region_id": "MT", "weight": 0.90, "role": "primary"},
+    {"region_id": "NAC", "weight": 0.85, "role": "primary"},
+    {"region_id": "IPS", "weight": 0.80, "role": "primary"},
+    {"region_id": "V4", "weight": 0.75, "role": "secondary"},
+    {"region_id": "BELT", "weight": 0.70, "role": "secondary"}
+  ],
+  "compulsion_loop": [
+    {"region_id": "NAC", "weight": 0.95, "role": "primary"},
+    {"region_id": "AMYGDALA", "weight": 0.85, "role": "primary"},
+    {"region_id": "ACC", "weight": 0.70, "role": "secondary"}
+  ],
+  "urgency_pressure": [
+    {"region_id": "AMYGDALA", "weight": 0.92, "role": "primary"},
+    {"region_id": "ACC", "weight": 0.85, "role": "primary"},
+    {"region_id": "INSULA", "weight": 0.78, "role": "secondary"},
+    {"region_id": "MT", "weight": 0.60, "role": "secondary"}
+  ],
+  "loss_aversion_trigger": [
+    {"region_id": "AMYGDALA", "weight": 0.90, "role": "primary"},
+    {"region_id": "INSULA", "weight": 0.85, "role": "primary"},
+    {"region_id": "ACC", "weight": 0.75, "role": "secondary"}
+  ],
+  "social_proof_override": [
+    {"region_id": "MPFC", "weight": 0.85, "role": "primary"},
+    {"region_id": "TPJ", "weight": 0.80, "role": "primary"},
+    {"region_id": "INSULA", "weight": 0.65, "role": "secondary"}
+  ],
+  "cognitive_ease": [
+    {"region_id": "LOC", "weight": 0.88, "role": "primary"},
+    {"region_id": "VLPFC", "weight": 0.80, "role": "primary"},
+    {"region_id": "V2", "weight": 0.65, "role": "secondary"},
+    {"region_id": "V4", "weight": 0.60, "role": "secondary"}
+  ],
+  "curiosity_gap": [
+    {"region_id": "NAC", "weight": 0.88, "role": "primary"},
+    {"region_id": "IPS", "weight": 0.80, "role": "primary"},
+    {"region_id": "DLPFC", "weight": 0.72, "role": "modulator"},
+    {"region_id": "MPFC", "weight": 0.65, "role": "secondary"}
+  ],
+  "awe_wonder": [
+    {"region_id": "PCC", "weight": 0.88, "role": "primary"},
+    {"region_id": "MPFC", "weight": 0.82, "role": "primary"},
+    {"region_id": "V4", "weight": 0.78, "role": "secondary"},
+    {"region_id": "A1", "weight": 0.65, "role": "secondary"},
+    {"region_id": "MT", "weight": 0.60, "role": "secondary"}
+  ],
+  "playful_joy": [
+    {"region_id": "NAC", "weight": 0.90, "role": "primary"},
+    {"region_id": "MT", "weight": 0.80, "role": "secondary"},
+    {"region_id": "V4", "weight": 0.78, "role": "secondary"},
+    {"region_id": "BELT", "weight": 0.65, "role": "secondary"}
+  ],
+  "serene_space": [
+    {"region_id": "PPA", "weight": 0.92, "role": "primary"},
+    {"region_id": "PCC", "weight": 0.85, "role": "primary"},
+    {"region_id": "A1", "weight": 0.70, "role": "secondary"},
+    {"region_id": "V4", "weight": 0.55, "role": "secondary"}
+  ],
+  "trustworthy_authority": [
+    {"region_id": "MPFC", "weight": 0.85, "role": "primary"},
+    {"region_id": "VLPFC", "weight": 0.78, "role": "primary"},
+    {"region_id": "PPA", "weight": 0.65, "role": "secondary"},
+    {"region_id": "LOC", "weight": 0.60, "role": "secondary"}
+  ]
+}

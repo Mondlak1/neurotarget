@@ -1,0 +1,4 @@
+# NeuroTarget requirements
+# Core: pure stdlib (json, re, sys, pathlib) — no extra deps for recommend/warn/compare/rewrite-css
+# Optional: requests for HF endpoint (analyze tool with media files)
+requests>=2.28.0

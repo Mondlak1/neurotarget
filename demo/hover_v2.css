@@ -1,0 +1,13 @@
+/* Demo hover v2 — gentle, calm-focus optimized */
+.btn {
+  background-color: #3498db;
+  transition-duration: 0.8s;
+  transition-timing-function: linear;
+  transform: scale(1);
+}
+
+.btn:hover {
+  transform: scale(1.02);
+  animation-duration: 0.8s;
+  animation-timing-function: linear;
+}

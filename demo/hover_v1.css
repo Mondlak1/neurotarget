@@ -1,0 +1,12 @@
+/* Demo hover v1 — abrupt, high-MT, low-PPA */
+.btn {
+  background-color: #e74c3c;
+  transition-duration: 0.05s;
+  transition-timing-function: ease-in;
+  transform: scale(1);
+}
+
+.btn:hover {
+  transform: scale(1.08);
+  animation-duration: 0.05s;
+}
