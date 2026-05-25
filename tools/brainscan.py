@@ -135,6 +135,149 @@ def features_to_activations(f: dict) -> dict:
     return a
 
 
+
+
+# -- Anatomical glass-brain rendering ----------------------------------------
+# Uses pre-rendered MNI152 glass brain (3 orthographic views: sagittal,
+# coronal, axial) + cached ROI pixel positions. Generated once via nilearn;
+# rendered per-frame with cv2 only for speed.
+
+_ASSETS_DIR = Path(__file__).parent.parent / "assets"
+_glass_brain_cache = {"loaded": False}
+
+
+def _load_glass_brain_assets():
+    if _glass_brain_cache.get("loaded"):
+        return _glass_brain_cache
+    import json as _json
+    base_path = _ASSETS_DIR / "glass_brain_base.png"
+    pos_path = _ASSETS_DIR / "glass_brain_roi_positions.json"
+    if not base_path.exists() or not pos_path.exists():
+        _glass_brain_cache["loaded"] = True
+        _glass_brain_cache["available"] = False
+        return _glass_brain_cache
+    img = cv2.imread(str(base_path), cv2.IMREAD_COLOR)
+    positions = _json.loads(pos_path.read_text(encoding="utf-8"))
+    _glass_brain_cache.update({
+        "loaded": True,
+        "available": True,
+        "image_bgr": img,
+        "roi_positions": positions["roi_positions"],
+        "image_size": positions["image_size"],
+    })
+    return _glass_brain_cache
+
+
+def render_glass_brain_panel(activations, t_sec, history, panel_w, panel_h):
+    assets = _load_glass_brain_assets()
+    if not assets.get("available"):
+        bg = make_brain_background(panel_w, panel_h)
+        return render_brain_panel(bg, activations, t_sec, history, panel_w, panel_h)
+
+    base_bgr = assets["image_bgr"]
+    base_w, base_h = assets["image_size"]
+    roi_positions = assets["roi_positions"]
+
+    brain_target_w = panel_w - 20
+    scale = brain_target_w / base_w
+    brain_h_scaled = int(base_h * scale)
+    brain_scaled = cv2.resize(base_bgr, (brain_target_w, brain_h_scaled),
+                              interpolation=cv2.INTER_LANCZOS4)
+
+    panel = np.full((panel_h, panel_w, 3), 22, dtype=np.uint8)
+
+    title_h = 30
+    cv2.putText(panel, "Predicted brain activation (MNI152 glass brain)",
+                (12, 22), cv2.FONT_HERSHEY_SIMPLEX, 0.50,
+                (220, 220, 235), 1, cv2.LINE_AA)
+    cv2.putText(panel, f"t = {t_sec:5.2f}s", (panel_w - 110, 22),
+                cv2.FONT_HERSHEY_SIMPLEX, 0.50,
+                (180, 180, 200), 1, cv2.LINE_AA)
+
+    brain_y0 = title_h + 5
+    brain_x0 = 10
+    panel[brain_y0:brain_y0 + brain_h_scaled,
+          brain_x0:brain_x0 + brain_target_w] = brain_scaled
+
+    overlay = panel.copy()
+    for roi, conf in ROI_LAYOUT.items():
+        a = activations.get(roi, 0.0)
+        for px_orig, py_orig in roi_positions.get(roi, []):
+            cx = brain_x0 + int(px_orig * scale)
+            cy = brain_y0 + int(py_orig * scale)
+            base_r = 5
+            glow_r = int(base_r + a * 14)
+            glow_color = tuple(int(c * (0.4 + a * 0.6)) for c in conf["color"])
+            cv2.circle(overlay, (cx, cy), glow_r, glow_color, -1, cv2.LINE_AA)
+            inner_color = tuple(min(255, int(c * (0.7 + a * 0.3))) for c in conf["color"])
+            cv2.circle(overlay, (cx, cy), base_r, inner_color, -1, cv2.LINE_AA)
+    panel = cv2.addWeighted(overlay, 0.85, panel, 0.15, 0)
+
+    view_label_y = brain_y0 + brain_h_scaled + 14
+    third_w = brain_target_w // 3
+    for i, view_label in enumerate(("sagittal", "coronal", "axial")):
+        lx = brain_x0 + i * third_w + third_w // 2
+        (tw, th), _ = cv2.getTextSize(view_label, cv2.FONT_HERSHEY_SIMPLEX, 0.40, 1)
+        cv2.putText(panel, view_label, (lx - tw // 2, view_label_y),
+                    cv2.FONT_HERSHEY_SIMPLEX, 0.40,
+                    (170, 165, 190), 1, cv2.LINE_AA)
+
+    bar_y0 = view_label_y + 18
+    sorted_rois = sorted(activations.items(), key=lambda x: -x[1])
+    cv2.putText(panel, "ROI activations", (12, bar_y0 - 6),
+                cv2.FONT_HERSHEY_SIMPLEX, 0.45,
+                (200, 200, 220), 1, cv2.LINE_AA)
+    bar_height = 18
+    bar_pad = 4
+    bar_max_w = panel_w - 130
+    for i, (roi, a) in enumerate(sorted_rois):
+        y0 = bar_y0 + i * (bar_height + bar_pad)
+        if y0 + bar_height > panel_h - 100:
+            break
+        cv2.rectangle(panel, (12, y0), (12 + bar_max_w, y0 + bar_height),
+                      (28, 24, 36), -1)
+        bw = int(bar_max_w * a)
+        col = ROI_LAYOUT.get(roi, {}).get("color", (200, 200, 200))
+        cv2.rectangle(panel, (12, y0), (12 + bw, y0 + bar_height), col, -1)
+        cv2.putText(panel, roi, (16, y0 + bar_height - 5),
+                    cv2.FONT_HERSHEY_SIMPLEX, 0.40,
+                    (15, 12, 20), 1, cv2.LINE_AA)
+        cv2.putText(panel, f"{a:.2f}", (12 + bar_max_w + 8, y0 + bar_height - 5),
+                    cv2.FONT_HERSHEY_SIMPLEX, 0.42,
+                    (210, 205, 220), 1, cv2.LINE_AA)
+
+    strip_h = 80
+    strip_y0 = panel_h - strip_h - 10
+    cv2.rectangle(panel, (10, strip_y0), (panel_w - 10, strip_y0 + strip_h),
+                  (15, 12, 20), -1)
+    cv2.rectangle(panel, (10, strip_y0), (panel_w - 10, strip_y0 + strip_h),
+                  (90, 80, 110), 1, cv2.LINE_AA)
+    if len(history) > 1:
+        rois_strip = ["NAC", "MT", "V4"]
+        strip_colors = {r: ROI_LAYOUT[r]["color"] for r in rois_strip}
+        max_pts = max(2, len(history))
+        x_step = (panel_w - 20) / max(1, max_pts - 1)
+        for roi in rois_strip:
+            pts = []
+            for i, (_t, acts) in enumerate(history):
+                px = int(10 + i * x_step)
+                py = int(strip_y0 + strip_h - 4 - (strip_h - 8) * acts.get(roi, 0))
+                pts.append((px, py))
+            if len(pts) >= 2:
+                cv2.polylines(panel, [np.array(pts, dtype=np.int32)],
+                              isClosed=False, color=strip_colors[roi],
+                              thickness=2, lineType=cv2.LINE_AA)
+        lx = 14
+        ly = strip_y0 + 14
+        for roi in rois_strip:
+            cv2.circle(panel, (lx, ly), 4, strip_colors[roi], -1, cv2.LINE_AA)
+            cv2.putText(panel, f"{roi} 6s", (lx + 8, ly + 4),
+                        cv2.FONT_HERSHEY_SIMPLEX, 0.36,
+                        (200, 200, 215), 1, cv2.LINE_AA)
+            lx += 60
+
+    return panel
+
 def render_brain_panel(bg: np.ndarray, activations: dict, t_sec: float,
                        history: deque, panel_w: int, panel_h: int) -> np.ndarray:
     """Compose the brain visualization: outline + ROI heat overlay + rolling strip."""
@@ -213,7 +356,7 @@ def render_brain_panel(bg: np.ndarray, activations: dict, t_sec: float,
 
 
 def brainscan(video_path: str, output_path: str | None = None,
-              fps_out: float | None = None, panel_w: int = 560,
+              fps_out: float | None = None, panel_w: int = 720,
               max_seconds: float | None = None) -> dict:
     """Process a video and emit a side-by-side brain-scan annotated mp4."""
     src = Path(video_path)
@@ -264,7 +407,10 @@ def brainscan(video_path: str, output_path: str | None = None,
         acts = features_to_activations(feats)
         history.append((t_sec, acts))
 
-        panel = render_brain_panel(brain_bg, acts, t_sec, history, panel_w, panel_h)
+        if _load_glass_brain_assets().get("available"):
+            panel = render_glass_brain_panel(acts, t_sec, history, panel_w, panel_h)
+        else:
+            panel = render_brain_panel(brain_bg, acts, t_sec, history, panel_w, panel_h)
 
         # Resize input frame to out_h if needed (keep aspect via letterbox)
         if h_in != out_h:
