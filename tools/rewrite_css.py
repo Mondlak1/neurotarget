@@ -80,6 +80,12 @@ EFFECT_CSS_PARAMS = {
         "transition-duration": ("0.2s", "Snappy reward reveal"),
         "color_saturation_target": "high",
     },
+    "dopaminemaxxing": {
+        "animation-duration": ("0.22s", "Reward burst 180-260ms; avoids gambling-rate continuous loops (Harris & Griffiths 2018)"),
+        "animation-timing-function": ("cubic-bezier(0.16, 1, 0.3, 1)", "Fast-out / soft-settle — rapid salience without looping lure (Grossman 2000)"),
+        "transition-duration": ("0.15s", "Sub-500ms feedback latency (McClure 2004)"),
+        "color_saturation_target": "high",
+    },
 }
 
 # Color saturation rewrites (expressed as CSS filter or note)

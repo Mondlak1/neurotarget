@@ -3,14 +3,53 @@
     "id": "calm_focus",
     "name": "Calm Focus",
     "description": "Quiet, sustained attention without anxiety. Optimal for deep work, reading, meditation apps.",
-    "brain_targets": ["PPA", "PCC", "DLPFC"],
-    "avoid_regions": ["AMYGDALA", "ACC"],
+    "brain_targets": [
+      "PPA",
+      "PCC",
+      "DLPFC"
+    ],
+    "avoid_regions": [
+      "AMYGDALA",
+      "ACC"
+    ],
     "stimulus_dimensions": {
-      "color": {"hue": [200, 240], "saturation": [0.15, 0.40], "brightness": [0.55, 0.75]},
-      "motion": {"speed": "none_to_very_slow", "fps": 0, "easing": "linear"},
-      "audio": {"frequency_hz": [200, 800], "type": "sustained_tone_or_nature", "bpm": null},
-      "typography": {"weight": "regular", "line_height_ratio": 1.6, "contrast_ratio_min": 7.0},
-      "layout": {"density": "low", "symmetry": "high", "white_space": "generous"}
+      "color": {
+        "hue": [
+          200,
+          240
+        ],
+        "saturation": [
+          0.15,
+          0.4
+        ],
+        "brightness": [
+          0.55,
+          0.75
+        ]
+      },
+      "motion": {
+        "speed": "none_to_very_slow",
+        "fps": 0,
+        "easing": "linear"
+      },
+      "audio": {
+        "frequency_hz": [
+          200,
+          800
+        ],
+        "type": "sustained_tone_or_nature",
+        "bpm": null
+      },
+      "typography": {
+        "weight": "regular",
+        "line_height_ratio": 1.6,
+        "contrast_ratio_min": 7.0
+      },
+      "layout": {
+        "density": "low",
+        "symmetry": "high",
+        "white_space": "generous"
+      }
     },
     "ethical_flag": false,
     "pro_social_alternative": null,
@@ -23,14 +62,53 @@
     "id": "warm_trust",
     "name": "Warm Trust",
     "description": "Feeling of social safety, credibility, and positive rapport. Optimal for onboarding, profiles, testimonials.",
-    "brain_targets": ["FFA", "TPJ", "MPFC"],
-    "avoid_regions": ["AMYGDALA", "ACC"],
+    "brain_targets": [
+      "FFA",
+      "TPJ",
+      "MPFC"
+    ],
+    "avoid_regions": [
+      "AMYGDALA",
+      "ACC"
+    ],
     "stimulus_dimensions": {
-      "color": {"hue": [20, 60], "saturation": [0.30, 0.55], "brightness": [0.65, 0.80]},
-      "motion": {"speed": "slow", "fps": 24, "easing": "ease_in_out"},
-      "audio": {"frequency_hz": [300, 1200], "type": "human_voice_warm", "bpm": 70},
-      "typography": {"weight": "regular_to_medium", "line_height_ratio": 1.5, "contrast_ratio_min": 4.5},
-      "layout": {"density": "low_medium", "symmetry": "moderate", "faces": "present_smiling"}
+      "color": {
+        "hue": [
+          20,
+          60
+        ],
+        "saturation": [
+          0.3,
+          0.55
+        ],
+        "brightness": [
+          0.65,
+          0.8
+        ]
+      },
+      "motion": {
+        "speed": "slow",
+        "fps": 24,
+        "easing": "ease_in_out"
+      },
+      "audio": {
+        "frequency_hz": [
+          300,
+          1200
+        ],
+        "type": "human_voice_warm",
+        "bpm": 70
+      },
+      "typography": {
+        "weight": "regular_to_medium",
+        "line_height_ratio": 1.5,
+        "contrast_ratio_min": 4.5
+      },
+      "layout": {
+        "density": "low_medium",
+        "symmetry": "moderate",
+        "faces": "present_smiling"
+      }
     },
     "ethical_flag": false,
     "pro_social_alternative": null,
@@ -43,14 +121,51 @@
     "id": "reward_anticipation",
     "name": "Reward Anticipation",
     "description": "Pleasant expectation of a positive outcome. Motivates action; drives engagement loops when used ethically.",
-    "brain_targets": ["NAC", "MPFC"],
-    "avoid_regions": ["AMYGDALA"],
+    "brain_targets": [
+      "NAC",
+      "MPFC"
+    ],
+    "avoid_regions": [
+      "AMYGDALA"
+    ],
     "stimulus_dimensions": {
-      "color": {"hue": [40, 80], "saturation": [0.60, 0.85], "brightness": [0.70, 0.90]},
-      "motion": {"speed": "medium", "fps": 30, "easing": "ease_out", "reveal_animation": true},
-      "audio": {"frequency_hz": [440, 1760], "type": "rising_tone_or_chime", "bpm": null},
-      "typography": {"weight": "medium_to_bold", "line_height_ratio": 1.4},
-      "layout": {"progress_indicator": true, "countdown_avoided": true, "celebration_cue": true}
+      "color": {
+        "hue": [
+          40,
+          80
+        ],
+        "saturation": [
+          0.6,
+          0.85
+        ],
+        "brightness": [
+          0.7,
+          0.9
+        ]
+      },
+      "motion": {
+        "speed": "medium",
+        "fps": 30,
+        "easing": "ease_out",
+        "reveal_animation": true
+      },
+      "audio": {
+        "frequency_hz": [
+          440,
+          1760
+        ],
+        "type": "rising_tone_or_chime",
+        "bpm": null
+      },
+      "typography": {
+        "weight": "medium_to_bold",
+        "line_height_ratio": 1.4
+      },
+      "layout": {
+        "progress_indicator": true,
+        "countdown_avoided": true,
+        "celebration_cue": true
+      }
     },
     "ethical_flag": false,
     "pro_social_alternative": null,
@@ -63,13 +178,43 @@
     "id": "visual_delight",
     "name": "Visual Delight",
     "description": "Aesthetic pleasure from color and form. Activates color and object areas for intrinsically satisfying UI.",
-    "brain_targets": ["V4", "LOC", "NAC"],
+    "brain_targets": [
+      "V4",
+      "LOC",
+      "NAC"
+    ],
     "avoid_regions": [],
     "stimulus_dimensions": {
-      "color": {"hue": [0, 360], "saturation": [0.55, 0.85], "brightness": [0.60, 0.80], "harmony": "analogous_or_triadic"},
-      "motion": {"speed": "slow_to_medium", "fps": 60, "easing": "spring", "particle_effects": true},
-      "audio": {"type": "musical_harmonic", "bpm": 90},
-      "layout": {"asymmetry": "intentional", "density": "medium", "focal_point": "strong"}
+      "color": {
+        "hue": [
+          0,
+          360
+        ],
+        "saturation": [
+          0.55,
+          0.85
+        ],
+        "brightness": [
+          0.6,
+          0.8
+        ],
+        "harmony": "analogous_or_triadic"
+      },
+      "motion": {
+        "speed": "slow_to_medium",
+        "fps": 60,
+        "easing": "spring",
+        "particle_effects": true
+      },
+      "audio": {
+        "type": "musical_harmonic",
+        "bpm": 90
+      },
+      "layout": {
+        "asymmetry": "intentional",
+        "density": "medium",
+        "focal_point": "strong"
+      }
     },
     "ethical_flag": false,
     "pro_social_alternative": null,
@@ -82,13 +227,34 @@
     "id": "smooth_flow",
     "name": "Smooth Flow State",
     "description": "Frictionless task progression. Targets motion system for perceptually smooth, effort-reducing animations.",
-    "brain_targets": ["MT", "DLPFC"],
-    "avoid_regions": ["ACC"],
+    "brain_targets": [
+      "MT",
+      "DLPFC"
+    ],
+    "avoid_regions": [
+      "ACC"
+    ],
     "stimulus_dimensions": {
-      "motion": {"speed": "medium", "fps": 60, "easing": "cubic_bezier_0.25_0.1_0.25_1", "jank_zero": true},
-      "color": {"saturation": [0.20, 0.45]},
-      "audio": {"type": "continuous_ambient", "no_sudden_transients": true},
-      "layout": {"animation_consistency": "high", "loading_states": "skeleton_not_spinner"}
+      "motion": {
+        "speed": "medium",
+        "fps": 60,
+        "easing": "cubic_bezier_0.25_0.1_0.25_1",
+        "jank_zero": true
+      },
+      "color": {
+        "saturation": [
+          0.2,
+          0.45
+        ]
+      },
+      "audio": {
+        "type": "continuous_ambient",
+        "no_sudden_transients": true
+      },
+      "layout": {
+        "animation_consistency": "high",
+        "loading_states": "skeleton_not_spinner"
+      }
     },
     "ethical_flag": false,
     "pro_social_alternative": null,
@@ -101,12 +267,32 @@
     "id": "spatial_orientation",
     "name": "Spatial Orientation",
     "description": "Clear sense of location within a product. Reduces navigation anxiety; improves wayfinding.",
-    "brain_targets": ["PPA", "IPS", "RSC"],
-    "avoid_regions": ["ACC"],
+    "brain_targets": [
+      "PPA",
+      "IPS",
+      "RSC"
+    ],
+    "avoid_regions": [
+      "ACC"
+    ],
     "stimulus_dimensions": {
-      "layout": {"wayfinding_cues": true, "breadcrumbs": true, "map_or_minimap": "optional", "spatial_metaphor": "consistent"},
-      "color": {"landmark_differentiation": true, "hue": [180, 250]},
-      "motion": {"parallax_subtle": true, "depth_cue": true}
+      "layout": {
+        "wayfinding_cues": true,
+        "breadcrumbs": true,
+        "map_or_minimap": "optional",
+        "spatial_metaphor": "consistent"
+      },
+      "color": {
+        "landmark_differentiation": true,
+        "hue": [
+          180,
+          250
+        ]
+      },
+      "motion": {
+        "parallax_subtle": true,
+        "depth_cue": true
+      }
     },
     "ethical_flag": false,
     "pro_social_alternative": null,
@@ -118,12 +304,26 @@
     "id": "focused_attention",
     "name": "Focused Attention",
     "description": "Directs visual attention to a specific UI element. Uses salience mechanisms for clear affordances.",
-    "brain_targets": ["IPS", "FEF"],
-    "avoid_regions": ["PCC"],
+    "brain_targets": [
+      "IPS",
+      "FEF"
+    ],
+    "avoid_regions": [
+      "PCC"
+    ],
     "stimulus_dimensions": {
-      "color": {"accent_contrast": "high", "background_muted": true},
-      "motion": {"target_element": "subtle_pulse_or_entrance", "distractor_motion": "none"},
-      "layout": {"whitespace_around_target": "generous", "visual_hierarchy": "clear"}
+      "color": {
+        "accent_contrast": "high",
+        "background_muted": true
+      },
+      "motion": {
+        "target_element": "subtle_pulse_or_entrance",
+        "distractor_motion": "none"
+      },
+      "layout": {
+        "whitespace_around_target": "generous",
+        "visual_hierarchy": "clear"
+      }
     },
     "ethical_flag": false,
     "pro_social_alternative": null,
@@ -135,13 +335,35 @@
     "id": "social_connection",
     "name": "Social Connection",
     "description": "Feeling of being seen and belonging. Activates social brain regions for community and co-presence.",
-    "brain_targets": ["FFA", "STS", "TPJ", "MPFC"],
+    "brain_targets": [
+      "FFA",
+      "STS",
+      "TPJ",
+      "MPFC"
+    ],
     "avoid_regions": [],
     "stimulus_dimensions": {
-      "layout": {"faces_present": true, "social_proof_counts": "optional", "co_presence_indicators": true},
-      "color": {"hue": [20, 40], "saturation": [0.30, 0.55]},
-      "motion": {"avatar_biological_motion": true},
-      "audio": {"type": "voice_or_crowd_ambient"}
+      "layout": {
+        "faces_present": true,
+        "social_proof_counts": "optional",
+        "co_presence_indicators": true
+      },
+      "color": {
+        "hue": [
+          20,
+          40
+        ],
+        "saturation": [
+          0.3,
+          0.55
+        ]
+      },
+      "motion": {
+        "avatar_biological_motion": true
+      },
+      "audio": {
+        "type": "voice_or_crowd_ambient"
+      }
     },
     "ethical_flag": false,
     "pro_social_alternative": null,
@@ -154,13 +376,35 @@
     "id": "deep_immersion",
     "name": "Deep Immersion",
     "description": "Narrative transportation, loss of self-consciousness, absorbed engagement. For games, stories, onboarding tours.",
-    "brain_targets": ["PCC", "MPFC", "STS"],
-    "avoid_regions": ["ACC", "DLPFC"],
+    "brain_targets": [
+      "PCC",
+      "MPFC",
+      "STS"
+    ],
+    "avoid_regions": [
+      "ACC",
+      "DLPFC"
+    ],
     "stimulus_dimensions": {
-      "layout": {"full_viewport": true, "ui_chrome_hidden": true, "narrative_frame": true},
-      "motion": {"speed": "contextual", "camera_movement": "smooth_parallax"},
-      "color": {"hue": "contextual", "saturation": [0.50, 0.75]},
-      "audio": {"type": "spatial_ambient_with_narrative"}
+      "layout": {
+        "full_viewport": true,
+        "ui_chrome_hidden": true,
+        "narrative_frame": true
+      },
+      "motion": {
+        "speed": "contextual",
+        "camera_movement": "smooth_parallax"
+      },
+      "color": {
+        "hue": "contextual",
+        "saturation": [
+          0.5,
+          0.75
+        ]
+      },
+      "audio": {
+        "type": "spatial_ambient_with_narrative"
+      }
     },
     "ethical_flag": false,
     "pro_social_alternative": null,
@@ -172,13 +416,46 @@
     "id": "energized_action",
     "name": "Energized Action",
     "description": "High arousal, positive valence. Good for fitness apps, CTA moments, celebration states.",
-    "brain_targets": ["MT", "NAC", "IPS"],
-    "avoid_regions": ["PCC"],
+    "brain_targets": [
+      "MT",
+      "NAC",
+      "IPS"
+    ],
+    "avoid_regions": [
+      "PCC"
+    ],
     "stimulus_dimensions": {
-      "color": {"saturation": [0.70, 0.95], "hue": [0, 30], "brightness": [0.75, 0.95]},
-      "motion": {"speed": "fast", "fps": 60, "easing": "ease_out_back", "impact_frames": true},
-      "audio": {"bpm": [120, 160], "type": "rhythmic_high_energy"},
-      "layout": {"density": "medium_high", "cta_prominent": true}
+      "color": {
+        "saturation": [
+          0.7,
+          0.95
+        ],
+        "hue": [
+          0,
+          30
+        ],
+        "brightness": [
+          0.75,
+          0.95
+        ]
+      },
+      "motion": {
+        "speed": "fast",
+        "fps": 60,
+        "easing": "ease_out_back",
+        "impact_frames": true
+      },
+      "audio": {
+        "bpm": [
+          120,
+          160
+        ],
+        "type": "rhythmic_high_energy"
+      },
+      "layout": {
+        "density": "medium_high",
+        "cta_prominent": true
+      }
     },
     "ethical_flag": false,
     "pro_social_alternative": null,
@@ -188,14 +465,25 @@
   },
   {
     "id": "compulsion_loop",
-    "name": "⚠ Compulsion Loop",
+    "name": "\u26a0 Compulsion Loop",
     "description": "Variable ratio reward schedule triggering compulsive checking. Exploits dopamine system. Dark pattern.",
-    "brain_targets": ["NAC", "AMYGDALA"],
+    "brain_targets": [
+      "NAC",
+      "AMYGDALA"
+    ],
     "avoid_regions": [],
     "stimulus_dimensions": {
-      "motion": {"unpredictable_reveal": true, "slot_machine_animation": true},
-      "audio": {"type": "random_reward_chime"},
-      "layout": {"infinite_scroll": true, "notification_badge": "unpredictable"}
+      "motion": {
+        "unpredictable_reveal": true,
+        "slot_machine_animation": true
+      },
+      "audio": {
+        "type": "random_reward_chime"
+      },
+      "layout": {
+        "infinite_scroll": true,
+        "notification_badge": "unpredictable"
+      }
     },
     "ethical_flag": true,
     "ethical_warning": "Variable-ratio reward schedules are structurally identical to slot machines and are associated with compulsive use, reduced user well-being, and attention dysregulation (Alter 2017; Montag et al. 2019). Prefer 'reward_anticipation' (fixed, transparent, user-controlled).",
@@ -207,14 +495,35 @@
   },
   {
     "id": "urgency_pressure",
-    "name": "⚠ Urgency Pressure",
+    "name": "\u26a0 Urgency Pressure",
     "description": "Artificial scarcity and countdown timers to force fast decisions. Activates threat circuits.",
-    "brain_targets": ["AMYGDALA", "ACC"],
-    "avoid_regions": ["DLPFC", "PCC"],
+    "brain_targets": [
+      "AMYGDALA",
+      "ACC"
+    ],
+    "avoid_regions": [
+      "DLPFC",
+      "PCC"
+    ],
     "stimulus_dimensions": {
-      "color": {"hue": [0, 15], "saturation": [0.80, 1.0]},
-      "motion": {"countdown_timer": true, "blinking": true},
-      "layout": {"scarcity_text": true, "timer_prominent": true}
+      "color": {
+        "hue": [
+          0,
+          15
+        ],
+        "saturation": [
+          0.8,
+          1.0
+        ]
+      },
+      "motion": {
+        "countdown_timer": true,
+        "blinking": true
+      },
+      "layout": {
+        "scarcity_text": true,
+        "timer_prominent": true
+      }
     },
     "ethical_flag": true,
     "ethical_warning": "Countdown timers and false scarcity exploit amygdala-driven threat responses to bypass DLPFC deliberation (Ariely 2008). This suppresses rational choice and is associated with buyer's remorse and brand distrust. Prefer 'focused_attention' for CTAs.",
@@ -226,13 +535,24 @@
   },
   {
     "id": "loss_aversion_trigger",
-    "name": "⚠ Loss Aversion Trigger",
+    "name": "\u26a0 Loss Aversion Trigger",
     "description": "Framing choices as losses rather than gains to exploit loss aversion asymmetry.",
-    "brain_targets": ["AMYGDALA", "INSULA"],
-    "avoid_regions": ["MPFC", "NAC"],
+    "brain_targets": [
+      "AMYGDALA",
+      "INSULA"
+    ],
+    "avoid_regions": [
+      "MPFC",
+      "NAC"
+    ],
     "stimulus_dimensions": {
-      "typography": {"loss_framing": true, "negative_default_opt_out": true},
-      "layout": {"confirmshaming_cta": true}
+      "typography": {
+        "loss_framing": true,
+        "negative_default_opt_out": true
+      },
+      "layout": {
+        "confirmshaming_cta": true
+      }
     },
     "ethical_flag": true,
     "ethical_warning": "Loss-framed choices and confirm-shaming exploit the amygdala-insula loss aversion circuit (Kahneman 2011; Tom et al. 2007), reducing user autonomy and satisfaction. Prefer 'reward_anticipation' with gain framing.",
@@ -244,12 +564,18 @@
   },
   {
     "id": "social_proof_override",
-    "name": "⚠ Social Proof Override",
+    "name": "\u26a0 Social Proof Override",
     "description": "Fabricated or manipulated social proof (fake reviews, inflated counts) to trigger conformity bias.",
-    "brain_targets": ["MPFC", "TPJ"],
+    "brain_targets": [
+      "MPFC",
+      "TPJ"
+    ],
     "avoid_regions": [],
     "stimulus_dimensions": {
-      "layout": {"fake_review_count": true, "inflated_badge": true}
+      "layout": {
+        "fake_review_count": true,
+        "inflated_badge": true
+      }
     },
     "ethical_flag": true,
     "ethical_warning": "Manipulated social proof exploits TPJ-MPFC social conformity circuits (Berns et al. 2010). When discovered, it triggers anterior insula disgust responses and permanent trust loss. Use real metrics only; prefer 'warm_trust' patterns.",
@@ -263,12 +589,34 @@
     "id": "cognitive_ease",
     "name": "Cognitive Ease",
     "description": "Low processing friction; fluency. Things that are easy to process feel true and good.",
-    "brain_targets": ["LOC", "VLPFC"],
-    "avoid_regions": ["ACC"],
+    "brain_targets": [
+      "LOC",
+      "VLPFC"
+    ],
+    "avoid_regions": [
+      "ACC"
+    ],
     "stimulus_dimensions": {
-      "color": {"hue": [180, 260], "saturation": [0.20, 0.40]},
-      "typography": {"font_size_min": 16, "contrast_ratio_min": 7.0, "font_family": "sans_serif_geometric"},
-      "layout": {"grid_alignment": "strict", "chunking": "4_plus_minus_1", "progressive_disclosure": true}
+      "color": {
+        "hue": [
+          180,
+          260
+        ],
+        "saturation": [
+          0.2,
+          0.4
+        ]
+      },
+      "typography": {
+        "font_size_min": 16,
+        "contrast_ratio_min": 7.0,
+        "font_family": "sans_serif_geometric"
+      },
+      "layout": {
+        "grid_alignment": "strict",
+        "chunking": "4_plus_minus_1",
+        "progressive_disclosure": true
+      }
     },
     "ethical_flag": false,
     "pro_social_alternative": null,
@@ -281,12 +629,25 @@
     "id": "curiosity_gap",
     "name": "Curiosity Gap (Ethical)",
     "description": "Positive arousal from information gap. Drives exploration and click-through when used without deception.",
-    "brain_targets": ["NAC", "IPS", "DLPFC"],
+    "brain_targets": [
+      "NAC",
+      "IPS",
+      "DLPFC"
+    ],
     "avoid_regions": [],
     "stimulus_dimensions": {
-      "typography": {"incomplete_information": true, "question_framing": true},
-      "motion": {"partial_reveal": true, "scroll_reveal": true},
-      "layout": {"teaser_content": true, "progressive_disclosure": true}
+      "typography": {
+        "incomplete_information": true,
+        "question_framing": true
+      },
+      "motion": {
+        "partial_reveal": true,
+        "scroll_reveal": true
+      },
+      "layout": {
+        "teaser_content": true,
+        "progressive_disclosure": true
+      }
     },
     "ethical_flag": false,
     "pro_social_alternative": null,
@@ -299,13 +660,45 @@
     "id": "awe_wonder",
     "name": "Awe and Wonder",
     "description": "Vastness + accommodation. Expands sense of time, reduces self-focus, increases prosocial behavior.",
-    "brain_targets": ["PCC", "MPFC", "V4"],
-    "avoid_regions": ["AMYGDALA"],
+    "brain_targets": [
+      "PCC",
+      "MPFC",
+      "V4"
+    ],
+    "avoid_regions": [
+      "AMYGDALA"
+    ],
     "stimulus_dimensions": {
-      "color": {"hue": [200, 280], "saturation": [0.40, 0.70], "brightness": [0.30, 0.60]},
-      "motion": {"speed": "very_slow", "scale": "panoramic", "parallax": true},
-      "audio": {"frequency_hz": [50, 400], "type": "vast_ambient_low_frequency"},
-      "layout": {"viewport_filling": true, "small_human_scale_cue": true}
+      "color": {
+        "hue": [
+          200,
+          280
+        ],
+        "saturation": [
+          0.4,
+          0.7
+        ],
+        "brightness": [
+          0.3,
+          0.6
+        ]
+      },
+      "motion": {
+        "speed": "very_slow",
+        "scale": "panoramic",
+        "parallax": true
+      },
+      "audio": {
+        "frequency_hz": [
+          50,
+          400
+        ],
+        "type": "vast_ambient_low_frequency"
+      },
+      "layout": {
+        "viewport_filling": true,
+        "small_human_scale_cue": true
+      }
     },
     "ethical_flag": false,
     "pro_social_alternative": null,
@@ -318,13 +711,37 @@
     "id": "playful_joy",
     "name": "Playful Joy",
     "description": "Light positive arousal, surprise, and fun. Suitable for onboarding delight, Easter eggs, confetti moments.",
-    "brain_targets": ["NAC", "MT", "V4"],
+    "brain_targets": [
+      "NAC",
+      "MT",
+      "V4"
+    ],
     "avoid_regions": [],
     "stimulus_dimensions": {
-      "color": {"saturation": [0.65, 0.90], "hue": [0, 360], "multi_hue": true},
-      "motion": {"fps": 60, "easing": "spring_bounce", "particle_burst": true},
-      "audio": {"type": "playful_chime_or_pop", "bpm": 120},
-      "layout": {"unexpected_element": true, "celebration_state": true}
+      "color": {
+        "saturation": [
+          0.65,
+          0.9
+        ],
+        "hue": [
+          0,
+          360
+        ],
+        "multi_hue": true
+      },
+      "motion": {
+        "fps": 60,
+        "easing": "spring_bounce",
+        "particle_burst": true
+      },
+      "audio": {
+        "type": "playful_chime_or_pop",
+        "bpm": 120
+      },
+      "layout": {
+        "unexpected_element": true,
+        "celebration_state": true
+      }
     },
     "ethical_flag": false,
     "pro_social_alternative": null,
@@ -336,13 +753,44 @@
     "id": "serene_space",
     "name": "Serene Space",
     "description": "Quiet, uncluttered, spa-like. Reduces cognitive load and activates place-area restfulness.",
-    "brain_targets": ["PPA", "PCC"],
-    "avoid_regions": ["ACC", "AMYGDALA"],
+    "brain_targets": [
+      "PPA",
+      "PCC"
+    ],
+    "avoid_regions": [
+      "ACC",
+      "AMYGDALA"
+    ],
     "stimulus_dimensions": {
-      "color": {"hue": [180, 220], "saturation": [0.10, 0.30], "brightness": [0.70, 0.85]},
-      "motion": {"speed": "none_to_barely_perceptible"},
-      "audio": {"type": "nature_water_wind", "frequency_hz": [100, 600]},
-      "layout": {"density": "very_low", "asymmetry": "organic", "negative_space": "dominant"}
+      "color": {
+        "hue": [
+          180,
+          220
+        ],
+        "saturation": [
+          0.1,
+          0.3
+        ],
+        "brightness": [
+          0.7,
+          0.85
+        ]
+      },
+      "motion": {
+        "speed": "none_to_barely_perceptible"
+      },
+      "audio": {
+        "type": "nature_water_wind",
+        "frequency_hz": [
+          100,
+          600
+        ]
+      },
+      "layout": {
+        "density": "very_low",
+        "asymmetry": "organic",
+        "negative_space": "dominant"
+      }
     },
     "ethical_flag": false,
     "pro_social_alternative": null,
@@ -355,18 +803,164 @@
     "id": "trustworthy_authority",
     "name": "Trustworthy Authority",
     "description": "Credibility through design cues that signal expertise and reliability. Good for healthcare, finance, legal products.",
-    "brain_targets": ["MPFC", "VLPFC"],
-    "avoid_regions": ["AMYGDALA", "INSULA"],
+    "brain_targets": [
+      "MPFC",
+      "VLPFC"
+    ],
+    "avoid_regions": [
+      "AMYGDALA",
+      "INSULA"
+    ],
     "stimulus_dimensions": {
-      "color": {"hue": [210, 250], "saturation": [0.20, 0.45]},
-      "typography": {"weight": "regular", "font_family": "serif_or_geometric_sans", "size_hierarchy_clear": true},
-      "layout": {"grid_strict": true, "credentials_visible": true, "clutter_low": true},
-      "motion": {"speed": "slow_or_none"}
+      "color": {
+        "hue": [
+          210,
+          250
+        ],
+        "saturation": [
+          0.2,
+          0.45
+        ]
+      },
+      "typography": {
+        "weight": "regular",
+        "font_family": "serif_or_geometric_sans",
+        "size_hierarchy_clear": true
+      },
+      "layout": {
+        "grid_strict": true,
+        "credentials_visible": true,
+        "clutter_low": true
+      },
+      "motion": {
+        "speed": "slow_or_none"
+      }
     },
     "ethical_flag": false,
     "pro_social_alternative": null,
     "citations": [
       "Fogg BJ (2003). Persuasive Technology: Using Computers to Change What We Think and Do. Morgan Kaufmann."
     ]
+  },
+  {
+    "id": "dopaminemaxxing",
+    "name": "Dopaminemaxxing",
+    "description": "Aggressive but evidence-cited NAC dopamine optimization. Uses peer-reviewed neuroscience of reward anticipation (Knutson MID), prediction error (Schultz), and multimodal binding (Vatakis) to maximize engagement WITHOUT crossing into compulsion-loop dark-pattern territory.",
+    "brain_targets": [
+      "NAC",
+      "MT",
+      "V4",
+      "IPS"
+    ],
+    "avoid_regions": [
+      "AMYGDALA",
+      "ACC"
+    ],
+    "stimulus_dimensions": {
+      "color": {
+        "hue": [
+          38,
+          55
+        ],
+        "saturation": [
+          0.85,
+          0.95
+        ],
+        "brightness": [
+          0.55,
+          0.68
+        ]
+      },
+      "motion": {
+        "burst_duration_ms": [
+          180,
+          260
+        ],
+        "timing_function": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "max_bursts_per_second": 2
+      },
+      "audio": {
+        "frequency_hz": [
+          500,
+          1200
+        ],
+        "envelope_ms": {
+          "attack": [
+            5,
+            15
+          ],
+          "decay": [
+            80,
+            180
+          ]
+        },
+        "sync_window_ms_max": 40
+      },
+      "anticipation": {
+        "window_ms": [
+          500,
+          1200
+        ],
+        "feedback_latency_ms_max": 500
+      },
+      "reward_cadence": {
+        "min_interval_ms_between_high_salience": 5000,
+        "deterministic_micro_feedback": true,
+        "probability_min": 0.7,
+        "probability_max": 0.9,
+        "transparency": "required",
+        "cooldown_after_n_in_30s": 3,
+        "cooldown_intensity_reduction": [
+          0.4,
+          0.6
+        ]
+      },
+      "trigger": "user-contingent success only (no page-load, no passive scroll)",
+      "layout": {
+        "celebration_only_on_genuine_positive": true
+      }
+    },
+    "ethical_flag": false,
+    "ethical_note": "Borderline \u2014 sits between reward_anticipation (clean) and compulsion_loop (dark pattern). Key constraints to stay on the ethical side: reward probability >=70%, transparent rules, user control preserved. If those constraints are not respected, this becomes compulsion_loop.",
+    "citations": [
+      "Knutson B et al. (2001). Anticipation of monetary reward selectively recruits nucleus accumbens. J Neurosci 21(16):RC159.",
+      "Schultz W (1997). A neural substrate of prediction and reward. Science 275:1593-9.",
+      "Fiorillo CD, Tobler PN, Schultz W (2003). Discrete coding of reward probability and uncertainty by dopamine neurons. Science 299:1898-902.",
+      "Clark L et al. (2009). Gambling near-misses enhance motivation. Neuron 61:481-90.",
+      "Koepp MJ et al. (1998). Evidence for striatal dopamine release during a video game. Nature 393:266-8.",
+      "Kaatsyri J et al. (2013). Active vs vicarious gaming activate striatum differently. Front Hum Neurosci 7:278.",
+      "Meshi D et al. (2013). NAcc response to reputation gains predicts social media intensity. Front Hum Neurosci 7:439.",
+      "Su S et al. (2021). Personalized short videos activate VTA/DMN. NeuroImage 237:118136.",
+      "Vatakis A, Spence C (2007). Crossmodal binding. Perception 36:1419-31.",
+      "Vroomen J, Keetels M (2010). Perception of intersensory synchrony. Atten Percept Psychophys 72:871-84.",
+      "Wilms L, Oberfeld D (2018). Color and emotion: hue/saturation/brightness. Psychol Res 82:896-914.",
+      "Elliot AJ, Maier MA (2014). Color psychology. Annu Rev Psychol 65:95-120.",
+      "McClure SM et al. (2004). Neural systems valuing immediate vs delayed monetary rewards. Science 306:503-7.",
+      "Grossman ED et al. (2000). Brain areas in biological motion perception. J Cogn Neurosci 12:711-20.",
+      "Harris A, Griffiths MD (2018). Speed of play in gambling. J Gambl Stud 34:393-412.",
+      "Dixon MJ et al. (2010). Losses disguised as wins in multi-line video slots. Addiction 105:1819-24.",
+      "Garea SS et al. (2021). Meta-analysis of loot-box spending and gambling. Int Gambl Stud.",
+      "Wardle H, Zendle D (2021). Loot boxes and at-risk gambling in young people. Cyberpsychol Behav Soc Netw 24:267-74.",
+      "European Parliament (2023). Addictive design of online services. Report A9-0340/2023.",
+      "EU Digital Services Act, Article 25 (Regulation EU 2022/2065).",
+      "WHO ICD-11 (2019). Gaming disorder, code 6C51.",
+      "APA (2018/2022). Internet Gaming Disorder fact sheet (DSM-5 Section III)."
+    ],
+    "ethics_anchors": {
+      "acceptable_dopaminemaxxing": [
+        "Rewards earned by user's own meaningful action",
+        "Outcomes truthful (no fake wins, no fake social proof, no hidden odds)",
+        "Randomness low-stakes, non-monetary, capped, paired with deterministic progress",
+        "Natural stopping points, cooldowns, mute/reduce-motion support",
+        "Personalization based on explicit user goals"
+      ],
+      "compulsion_loop_dark_patterns": [
+        "Paid randomized rewards (loot boxes, gacha, scarcity timers, opaque odds)",
+        "Losses disguised as wins (celebrating partial failure)",
+        "Infinite scroll, autoplay, pull-to-refresh, recapture notifications",
+        "Fake social notifications, fake likes, fake 'is typing'",
+        "Designed to extend session time against user intent"
+      ]
+    }
   }
 ]

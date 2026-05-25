@@ -21,19 +21,44 @@ UI/audio/copy stimuli might engage specific brain regions. It draws on:
 - **Curated neuroscience literature** (~20 named effects mapped to brain regions with citations)
 - **HCP-MMP1 atlas** (Glasser et al. 2016) — 20 brain regions with stimulus sensitivity profiles
 
-It ships 5 tools: `recommend`, `analyze`, `compare`, `warn`, and `rewrite-css`.
+It ships 7 tools: `recommend`, `analyze`, `compare`, `warn`, `rewrite-css`,
+`fix` (rule-level safe patcher with optional `--colors` NAC dopamine shift),
+and `brainscan` (side-by-side video + real-time brain activation panel).
 
 ---
 
-## Install
+## Install (one-liner)
 
+**Linux / macOS:**
 ```bash
-git clone https://github.com/Mondlak1/neurotarget ~/.claude/skills/neurotarget
-pip install -r ~/.claude/skills/neurotarget/requirements.txt
+curl -sSL https://raw.githubusercontent.com/Mondlak1/neurotarget/main/install.sh | bash
 ```
 
-Or just copy `skill/SKILL.md` into `~/.claude/skills/neurotarget/SKILL.md` to use as a
-Claude Code skill without the Python CLI.
+**Windows (PowerShell):**
+```powershell
+irm https://raw.githubusercontent.com/Mondlak1/neurotarget/main/install.ps1 | iex
+```
+
+Installs:
+- `~/.neurotarget/` — shared tools, KB, demo files
+- `~/.claude/skills/neurotarget/SKILL.md` — invoke with `/neurotarget`
+- `~/.claude/skills/dopaminemaxxing/SKILL.md` — invoke with `/dopaminemaxxing`
+- Same skills under `~/.codex/skills/` if Codex CLI is installed
+
+After install, in any Claude Code session:
+
+```
+/neurotarget          ← full toolkit (recommend / analyze / fix / brainscan / etc.)
+/dopaminemaxxing      ← aggressive NAC-targeting mode with ethics guardrails
+```
+
+Or call the CLI directly:
+
+```bash
+python ~/.neurotarget/neurotarget.py recommend dopaminemaxxing
+python ~/.neurotarget/neurotarget.py fix ./styles.css dopaminemaxxing --colors --save
+python ~/.neurotarget/neurotarget.py brainscan ./gameplay.mp4
+```
 
 ---
 
