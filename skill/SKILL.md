@@ -201,6 +201,33 @@ User: Fix the findings in my game's stylesheet — make it calmer
 
 ---
 
+
+
+### `brainscan <video>` *(real-time brain visualization)*
+
+Takes a video file and produces a side-by-side mp4: original video on the
+left, a brain visualization on the right showing predicted ROI activations
+updating frame-by-frame, with a rolling 6-second history strip showing the
+NAC / MT / V4 traces. Plays at real-time (1x) speed synced to the input.
+
+Heuristic-based — uses simple per-frame visual features (color hue,
+saturation, brightness, motion magnitude) mapped to ROIs via the same
+literature priors that power the other tools. Not a TRIBE v2 forward pass.
+
+**Signature:** `brainscan(video_path: str, output_path: str | None = None, max_seconds: float | None = None) -> BrainscanResult`
+
+**Example:**
+```
+neurotarget brainscan ./gameplay.mp4 --out ./gameplay_brain.mp4 --seconds 30
+```
+
+**Output:** new mp4 next to the input (or at `--out` path) playable at 1x.
+Render speed ~1.5x real-time on CPU.
+
+Requires: opencv-python (added in requirements.txt).
+
+---
+
 ### `rewrite-css <file>`
 Parses CSS keyframe/transition animations and rewrites parameters toward a target brain effect.
 Pure lookup — no ML at runtime. Outputs patched CSS + explanation of changes.

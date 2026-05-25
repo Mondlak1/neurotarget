@@ -10,6 +10,7 @@ Usage:
   neurotarget warn <effect>
   neurotarget rewrite-css <file.css> <effect>
   neurotarget fix <file.css> [target_effect] [--save | --apply]
+  neurotarget brainscan <video.mp4> [--out <output.mp4>] [--seconds N]
   neurotarget list-effects
 """
 import sys
@@ -64,6 +65,11 @@ def main():
     elif cmd == "fix":
         from fix import main as run
         sys.argv = ["fix"] + args
+        run()
+
+    elif cmd in ("brainscan", "scan"):
+        from brainscan import main as run
+        sys.argv = ["brainscan"] + args
         run()
 
     elif cmd in ("list-effects", "list", "effects"):
